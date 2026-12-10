@@ -3,7 +3,7 @@
 - **Version**: 1.0.0 
 - **Certified**: No 
 - **Publisher**: Fortinet 
-- **Compatible Version**: FortiSOAR 8.0.0 and later 
+- **Compatible Version**: FortiSOAR 7.6.4 and later 
 
 # Overview 
 
@@ -11,9 +11,9 @@ FortiGuard Labs is monitoring active exploitation of NemesIIS (CVE-2026-142748),
 
 The vulnerability resides in ASP.NET's dynamic compilation process, which converts requested web pages into executable code. By sending a specially crafted HTTP request, an unauthenticated remote attacker can inject malicious code into the compilation process and execute commands on a vulnerable server with the privileges of the affected application pool. 
 
- The **Outbreak Response - NemesIIS** solution pack works with the Threat Hunt rules in [Outbreak Response Framework](https://github.com/fortinet-fortisoar/solution-pack-outbreak-response-framework/blob/release/2.0.0/docs/background-information.md#threat-hunt-rules) solution pack to conduct hunts that identify and help investigate potential Indicators of Compromise (IOCs) associated with this vulnerability within operational environments of *FortiSIEM*, *FortiAnalyzer*.
+ The **Outbreak Response - NemesIIS** solution pack works with the Threat Hunt rules in [Outbreak Response Framework](https://github.com/fortinet-fortisoar/solution-pack-outbreak-response-framework/blob/release/2.3.0/docs/background-information.md#threat-hunt-rules) solution pack to conduct hunts that identify and help investigate potential Indicators of Compromise (IOCs) associated with this vulnerability within operational environments of *FortiSIEM*, *FortiAnalyzer*.
 
- The [FortiGuard Outbreak Page]() contains information about the outbreak alert **Outbreak Response - NemesIIS**. 
+ The [FortiGuard Outbreak Page](https://www.fortiguard.com/outbreak-alert/nemesiis) contains information about the outbreak alert **Outbreak Response - NemesIIS**. 
 
 ## Background: 
 
